@@ -1,394 +1,488 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-   <head>
-     <meta charset="UTF-8" />
-     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-     <title>Restaurant Website</title>
-     <link rel="stylesheet" href="CSS/styles.css">
-     <link rel="icon" type="img/png" href="imgs/icon.jpeg">
-    </head>
-    
-    <body id="top">
-      <header>
-        <nav class="navbar">
-          <div class="container">
-            <div class="logo">
-             <a href="index.html">JJ'S Restaurant Website</a>
-            </div>
-           <!-- <div class="container">-->
-           <ul class="nav-links">
-             <li><a href="index.html">Home</a></li>
-             <li><a href="about.html" >About</a></li>
-             <li><a href="menu.html" class="active">Menu</a></li>
-             <li><a href="contact.html">Contact</a></li>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JJ'S Restaurant Website</title>
+    <link rel="stylesheet" href="CSS/styles.css" />
+    <link rel="icon" type="img/png" href="imgs/icon.jpeg" />
+  </head>
+
+  <body id="top">
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <a href="index.html">JJ'S Restaurant Website</a>
+          </div>
+          <!-- <div class="container">-->
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html" class="active">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="menu">
+        <div class="container">
+          <h1>Our Menu</h1>
+          <div class="menu-section">
+            <h2>Appetizers</h2>
+            <ul>
+              <li class="menu-item">
+                <img src="imgs/rolls.png" alt="Lumpia" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Lumpia</span>
+                    <span class="price">Php. 120</span>
+                  </div>
+                  <p>
+                    Crispy Spring Rolls filled with seasoned vegetables and
+                    meat.
+                  </p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img src="imgs/soup.png" alt="Mushroom Soup" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Mushroom Soup</span>
+                    <span class="price">Php. 130</span>
+                  </div>
+                  <p>Creamy soup with fresh mushrooms and herbs</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/calamari.png"
+                  alt="Calamari Rings"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Calamari Rings</span>
+                    <span class="price">Php. 180</span>
+                  </div>
+                  <p>Lightly battered friced squid rings with a zesty dip.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/sticks.png"
+                  alt="Monzzarella Sticks"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Monzzarella Sticks</span>
+                    <span class="price">Php. 150</span>
+                  </div>
+                  <p>Golden fried sticks with gooey monzzarella inside.</p>
+                </div>
+              </li>
             </ul>
           </div>
-        </nav>
-      </header>
-      
-      <main>
-        <section class="menu">
-          <div class="container">
-            <h1>Our Menu</h1>
-            <div class="menu-section">
-              <h2>Appetizers</h2>
-              <ul>
-                <li class="menu-item">
-                  <img src="imgs/rolls.png" alt="Lumpia" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Lumpia</span>
-                                  <span class="price">Php. 120</span>
-                          </div>
-                          <p>Crispy Spring Rolls filled with seasoned vegetables and meat.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/soup.png" alt="Mushroom Soup" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Mushroom Soup</span>
-                                  <span class="price">Php. 130</span>
-                          </div>
-                          <p>Creamy soup with fresh mushrooms and herbs</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/calamari.png" alt="Calamari Rings" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Calamari Rings</span>
-                                  <span class="price">Php. 180</span>
-                          </div>
-                          <p>Lightly battered friced squid rings with a zesty dip.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/sticks.png" alt="Monzzarella Sticks" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Monzzarella Sticks</span>
-                                  <span class="price">Php. 150</span>
-                          </div>
-                          <p>Golden fried sticks with gooey monzzarella inside.</p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-            
-            <div class="menu-section">
-              <h2>Main Courses</h2>
-              <ul>
-                <li class="menu-item">
-                  <img src="imgs/adobo.png" alt="Adoboo" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Adobo</span>
-                                  <span class="price">Php. 220</span>
-                          </div>
-                          <p>Philippine Adobo</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/fried.png" alt="Fried Chicken" class="dish-img">
-                  <div class="details"> 
-                          <div class="title-row">
-                                  <span class="dish">Fried Chicken</span>
-                                  <span class="price">Php. 200</span>
-                          </div>
-                          <p>Juicy chicken coated in crunchy batter.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/honchickgar.png" alt="Honey Chicken Garlic" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Honey Chicken Garlic</span>
-                                  <span class="price">Php. 250</span>
-                          </div>
-                          <p>Sweet and savory chicken glazed with honey and garlic.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/buffalo.png" alt="Buffalo Wings" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Buffalo Wings</span>
-                                  <span class="price">Php. 220</span>
-                          </div>
-                          <p>Spicy chicken wings with dipping sauce.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/parmesan.png" alt="Chicken Parmesan" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Chicken Parmesan</span>
-                                  <span class="price">Php. 260</span>
-                          </div>
-                          <p>Breaded chicken topped with marinara sauce and melted cheese.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/lemonchick.png" alt="Lemon Chicken Thigh" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Lemon Chicken Thigh</span>
-                                  <span class="price">Php. 240</span>
-                          </div>
-                          <p>Chicken thighs marinated with fresh lemon and herbs.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/ribs.png" alt="Chicken Ribs" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Chicken Ribs</span>
-                                  <span class="price">Php. 280</span>
-                          </div>
-                          <p>Flavorful ribs cooked on perfection.</p>
-                  </div>
-                </li>
-                
-                 <li class="menu-item">
-                  <img src="imgs/asianwings.png" alt="Sticky Asian Wings" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Sticky Asian Wings</span>
-                                  <span class="price">Php. 230</span>
-                          </div>
-                          <p>Wings coated in sweet and tangy Asian-style glaze.</p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-            
-            <div class="menu-section">
-              <h2>Pastries and Deserts</h2>
-              <ul>
-                <li class="menu-item">
-                  <img src="imgs/halo.png" alt="" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Halo-halo</span>
-                                  <span class="price">Php. 150</span>
-                          </div>
-                          <p>Shaved ice with sweet beans, fruits, milk, and a scoop of ube ice cream.</p>
-                  </div>
-                </li>
-                      
-                <li class="menu-item">
-                  <img src="imgs/puff.png" alt="Cream Puff" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Cream Puff</span>
-                                  <span class="price">Php. 120</span>
-                          </div>
-                          <p>Light pastry filled with rich custard.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/chocotira.png" alt="Chocolate Tiramisu" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Chocolate Tiramisu</span>
-                                  <span class="price">Php. 180</span>
-                          </div>
-                          <p>Layered dessert with chocolate and mascarpone cream.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/strawtira.png" alt="Strawberry Tiramisu" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Strawberry Tiramisu</span>
-                                  <span class="price">Php. 180</span>
-                          </div>
-                          <p>Sweet strawberry layers with soft cream.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/machatira.png" alt="Macha Tiramisu" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Macha Tiramisu</span>
-                                  <span class="price">Php. 180</span>
-                          </div>
-                          <p>Green tea flavored dessert with mascarpone.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/chocolat.png" alt="Pain Un Chocolat" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Pain Un Chocolat</span>
-                                  <span class="price">Php. 150</span>
-                          </div>
-                          <p>Flaky pastry filled with rich chocolate filling.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                <img src="imgs/brulee.png" alt="Creme Brulee" class="dish-img">
+
+          <div class="menu-section">
+            <h2>Main Courses</h2>
+            <ul>
+              <li class="menu-item">
+                <img src="imgs/adobo.png" alt="Adoboo" class="dish-img" />
                 <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Creme Brulee</span>
-                                  <span class="price">Php. 200</span>
-                          </div>
-                          <p>Smooth custard with crisp caramelized top.</p>
+                  <div class="title-row">
+                    <span class="dish">Adobo</span>
+                    <span class="price">Php. 220</span>
                   </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/flan.png" alt="Leche Flan" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Lehce Flan</span>
-                                  <span class="price">Php. 150</span>
-                          </div>
-                          <p>Smooth and creamy caramel custard, rich in flavor and perfectly sweetened.</p>
+                  <p>Philippine Adobo</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/fried.png"
+                  alt="Fried Chicken"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Fried Chicken</span>
+                    <span class="price">Php. 200</span>
                   </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/eclair.png" alt="Eclair" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Eclair</span>
-                                  <span class="price">Php. 140</span>
-                          </div>
-                          <p>Choux pastry filled with cream and chocolate.</p>
+                  <p>Juicy chicken coated in crunchy batter.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/honchickgar.png"
+                  alt="Honey Chicken Garlic"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Honey Chicken Garlic</span>
+                    <span class="price">Php. 250</span>
                   </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/lamington.png" alt="Lamington" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Lamington</span>
-                                  <span class="price">Php. 150</span>
-                          </div>
-                          <p>Sponge cake coated with chocolate and coconut.</p>
+                  <p>Sweet and savory chicken glazed with honey and garlic.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/buffalo.png"
+                  alt="Buffalo Wings"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Buffalo Wings</span>
+                    <span class="price">Php. 220</span>
                   </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/mousse.png" alt="Chocolate Mousse" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Chocolate Mousse</span>
-                                  <span class="price">Php. 160</span>
-                          </div>
-                          <p>Light and airy chocolate dessert.</p>
+                  <p>Spicy chicken wings with dipping sauce.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/parmesan.png"
+                  alt="Chicken Parmesan"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Chicken Parmesan</span>
+                    <span class="price">Php. 260</span>
                   </div>
-                </li>
-                
-              </ul>
-            </div>
-            
-            <div class="menu-section">
-              <h2>Drinks</h2>
-              <ul>
-                <li class="menu-item">
-                  <img src="imgs/pinejuice.png" alt="Pineapple Juice" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Pineapple Juice</span>
-                                  <span class="price">Php. 80</span>
-                          </div>
-                          <p>Sweet juice made from ripe pineapples.</p>
+                  <p>
+                    Breaded chicken topped with marinara sauce and melted
+                    cheese.
+                  </p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/lemonchick.png"
+                  alt="Lemon Chicken Thigh"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Lemon Chicken Thigh</span>
+                    <span class="price">Php. 240</span>
                   </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/icetea.png" alt="Iced Lemon Tea" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Iced Lemon Tea</span>
-                                  <span class="price">Php. 70</span>
-                          </div>
-                          <p>Refreshing iced tea with ice.</p>
+                  <p>Chicken thighs marinated with fresh lemon and herbs.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img src="imgs/ribs.png" alt="Chicken Ribs" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Chicken Ribs</span>
+                    <span class="price">Php. 280</span>
                   </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/icedcoff.png" alt="Iced Coffee" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Iced Coffee</span>
-                                  <span class="price">Php. 90</span>
-                          </div>
-                          <p>Chilled coffee served with ice.</p>
+                  <p>Flavorful ribs cooked on perfection.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/asianwings.png"
+                  alt="Sticky Asian Wings"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Sticky Asian Wings</span>
+                    <span class="price">Php. 230</span>
                   </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/coffee.png" alt="Coffee" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Coffee</span>
-                                  <span class="price">Php. 60</span>
-                          </div>
-                          <p>Hot brewed coffee.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/mango.png" alt="Mango Smoothie" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Mango Smoothie</span>
-                                  <span class="price">Php. 130</span>
-                          </div>
-                          <p>Fresh mango blended into a refreshing drink.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/chocomik.png" alt="Chocolate Milkshake" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Chocolate Milkshake</span>
-                                  <span class="price">Php. 120</span>
-                          </div>
-                          <p>Thick and creamy chocolate shake.</p>
-                  </div>
-                </li>
-                
-                <li class="menu-item">
-                  <img src="imgs/strawmilk.png" alt="Strawberry Milkshake" class="dish-img">
-                  <div class="details">
-                          <div class="title-row">
-                                  <span class="dish">Strawberry Milkshake</span>
-                                  <span class="price">Php. 120</span>
-                          </div>
-                          <p>Sweet and fruity strawberry shake.</p>
-                  </div>
-                </li>
-              </ul>
-            </div>
+                  <p>Wings coated in sweet and tangy Asian-style glaze.</p>
+                </div>
+              </li>
+            </ul>
           </div>
-        </section>
-        
-      </main>
-      <a href="#top" class="back-to-top">Back to top</a>
-      <footer>
-        <div class="container">
-          <p>&copy; JJ'S Restaurant. The food is made with love.</p>
+
+          <div class="menu-section">
+            <h2>Pastries and Deserts</h2>
+            <ul>
+              <li class="menu-item">
+                <img src="imgs/halo.png" alt="" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Halo-halo</span>
+                    <span class="price">Php. 150</span>
+                  </div>
+                  <p>
+                    Shaved ice with sweet beans, fruits, milk, and a scoop of
+                    ube ice cream.
+                  </p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img src="imgs/puff.png" alt="Cream Puff" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Cream Puff</span>
+                    <span class="price">Php. 120</span>
+                  </div>
+                  <p>Light pastry filled with rich custard.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/chocotira.png"
+                  alt="Chocolate Tiramisu"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Chocolate Tiramisu</span>
+                    <span class="price">Php. 180</span>
+                  </div>
+                  <p>Layered dessert with chocolate and mascarpone cream.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/strawtira.png"
+                  alt="Strawberry Tiramisu"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Strawberry Tiramisu</span>
+                    <span class="price">Php. 180</span>
+                  </div>
+                  <p>Sweet strawberry layers with soft cream.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/machatira.png"
+                  alt="Macha Tiramisu"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Macha Tiramisu</span>
+                    <span class="price">Php. 180</span>
+                  </div>
+                  <p>Green tea flavored dessert with mascarpone.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/chocolat.png"
+                  alt="Pain Un Chocolat"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Pain Un Chocolat</span>
+                    <span class="price">Php. 150</span>
+                  </div>
+                  <p>Flaky pastry filled with rich chocolate filling.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/brulee.png"
+                  alt="Creme Brulee"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Creme Brulee</span>
+                    <span class="price">Php. 200</span>
+                  </div>
+                  <p>Smooth custard with crisp caramelized top.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img src="imgs/flan.png" alt="Leche Flan" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Lehce Flan</span>
+                    <span class="price">Php. 150</span>
+                  </div>
+                  <p>
+                    Smooth and creamy caramel custard, rich in flavor and
+                    perfectly sweetened.
+                  </p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img src="imgs/eclair.png" alt="Eclair" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Eclair</span>
+                    <span class="price">Php. 140</span>
+                  </div>
+                  <p>Choux pastry filled with cream and chocolate.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/lamington.png"
+                  alt="Lamington"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Lamington</span>
+                    <span class="price">Php. 150</span>
+                  </div>
+                  <p>Sponge cake coated with chocolate and coconut.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/mousse.png"
+                  alt="Chocolate Mousse"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Chocolate Mousse</span>
+                    <span class="price">Php. 160</span>
+                  </div>
+                  <p>Light and airy chocolate dessert.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-section">
+            <h2>Drinks</h2>
+            <ul>
+              <li class="menu-item">
+                <img
+                  src="imgs/pinejuice.png"
+                  alt="Pineapple Juice"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Pineapple Juice</span>
+                    <span class="price">Php. 80</span>
+                  </div>
+                  <p>Sweet juice made from ripe pineapples.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/icetea.png"
+                  alt="Iced Lemon Tea"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Iced Lemon Tea</span>
+                    <span class="price">Php. 70</span>
+                  </div>
+                  <p>Refreshing iced tea with ice.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/icedcoff.png"
+                  alt="Iced Coffee"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Iced Coffee</span>
+                    <span class="price">Php. 90</span>
+                  </div>
+                  <p>Chilled coffee served with ice.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img src="imgs/coffee.png" alt="Coffee" class="dish-img" />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Coffee</span>
+                    <span class="price">Php. 60</span>
+                  </div>
+                  <p>Hot brewed coffee.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/mango.png"
+                  alt="Mango Smoothie"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Mango Smoothie</span>
+                    <span class="price">Php. 130</span>
+                  </div>
+                  <p>Fresh mango blended into a refreshing drink.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/chocomik.png"
+                  alt="Chocolate Milkshake"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Chocolate Milkshake</span>
+                    <span class="price">Php. 120</span>
+                  </div>
+                  <p>Thick and creamy chocolate shake.</p>
+                </div>
+              </li>
+
+              <li class="menu-item">
+                <img
+                  src="imgs/strawmilk.png"
+                  alt="Strawberry Milkshake"
+                  class="dish-img"
+                />
+                <div class="details">
+                  <div class="title-row">
+                    <span class="dish">Strawberry Milkshake</span>
+                    <span class="price">Php. 120</span>
+                  </div>
+                  <p>Sweet and fruity strawberry shake.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
         </div>
-      </footer>
-    </body>
+      </section>
+    </main>
+    <a href="#top" class="back-to-top">Back to top</a>
+    <footer>
+      <div class="container">
+        <p>&copy; JJ'S Restaurant. The food is made with love.</p>
+      </div>
+    </footer>
+  </body>
 </html>
