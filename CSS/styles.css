@@ -1,0 +1,328 @@
+html{
+  scroll-behavior: smooth;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Sans-Serif;
+  line-height: 1.6;
+  color: black;
+  background: #F1E4D1;
+}
+
+.container{
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navbar{
+  background-color: #162660;
+  padding: 1em 0;
+}
+
+.navbar .container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar .logo a{
+  color: #D0E6FD;
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+.navbar .nav-links{
+  list-style: none;
+  display: flex;
+}
+
+.navbar  .nav-links li{
+  margin-left: 1.5em;
+}
+
+.navbar .nav-links a{
+        color: white;
+  color-rendering: black;
+  text-decoration: none;
+  font-size: 1em;
+  transition: color .3s ease;
+}
+.nav-links a{
+        display: grid;
+        gap:1px;
+        padding: 10px;
+        margin: 0;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active{
+  color: #C9B6E4;
+  text-decoration: underline;
+}
+
+.hero{
+  color: #D0E6FD;
+  padding: 5em 0;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero::before{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url("../imgs/header.jpg") no-repeat center center/cover fixed;
+        filter: blur(6px);
+        z-index: -1;
+}
+
+.hero h1{
+  font-size: 3em;
+  margin-bottom: .5em;
+}
+
+.hero p{
+  font-size: 1em;
+}
+
+.about, .menu, .contact, .testimonials{
+  padding: 3em 0;
+}
+
+.about h1, .menu h1, .contact h1, .testimonials h2{
+  text-align: center;
+  margin-bottom: 1em;
+  color: #162660;
+}
+
+.testimonials{
+  background-color: #F1E4D1;
+}
+
+.testimonials .testimonial{
+  margin-bottom: 1.5em;
+  padding: 1em;
+  border-left: 5px solid #162660;
+  background: #ffff;
+  border-radius: 10px;
+}
+
+.testimonials .testimonial p{
+  font-style: italic;
+}
+
+.testimonials .testimonial span{
+  display: block;
+  margin-top: .5em;
+  font-weight: bold;
+  text-align: right;
+  color: black;
+}
+
+/*ABOUT HTML*/
+.about{
+        padding: 3em 0;
+        text-align: center;
+}
+
+.about h1{
+        color: #162660;
+        margin-bottom: 1em;
+}
+
+.about p{
+        max-width: 800px;
+        margin: 0 auto 1em auto;
+        line-height: 1.8;
+        font-size: 1em;
+        text-align: justify;
+}
+
+.banner{
+        margin-top: 2em;
+}
+
+.banner img{
+        width: 100%;
+        height: auto;
+        border-radius: 5px;
+}
+
+/*MENU. HTML*/
+.menu-section{
+  margin-bottom: 2em;
+}
+
+.menu-section h2{
+  border-bottom: 2px solid #162660;
+  padding-bottom: .5em;
+  margin-bottom: 1em;
+  color: #162660;
+}
+
+.menu-section ul{
+  list-style: none;
+}
+
+.menu-section li{
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        background: #D0E6FD;
+        padding: 1em;
+        border-radius: 1px;
+        margin-bottom: 1em;
+}
+
+.menu-section .dish-img{
+        width: 110px;
+        height: 110px;
+        object-fit: cover;
+        border-radius: 5px;
+        margin-right: 1em;
+        flex-shrink: 0;
+}  
+
+.menu-section .details{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+}
+
+.menu-section .details .title-row{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+
+.menu-section .details p{
+        margin-top: .5em;
+}
+
+.menu-item{
+        display: flex;
+}
+
+.menu-section .dish {
+        font-weight: bold;
+}
+
+.menu-section .price{
+        float: right;
+}
+
+/*CONTACT FORM*/
+.contact-details{
+        margin-bottom: 2em;
+        text-align: center;
+}
+
+.contact-form{
+        max-width: 600px;
+        margin: 0 auto;
+}
+
+.contact-form label{
+        display: block;
+        margin-bottom: .5em;
+        font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea{
+        width: 100%;
+        padding: .75em;
+        margin-bottom: 1em;
+        border: 1px solid black;
+        border-radius: 5px;
+        field-sizing: content;
+}
+
+.contact-form button{
+        display: inline-block;
+        background: #D0E6FD;
+        color: black;
+        border: none;
+        padding: .75em 1.05em;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: background .3s ease;
+}
+
+.contact-form button:hover{
+        background-color: #162660;
+        color: #D0E6FD;
+}
+
+.contact-form .button-group{
+        display: flex;
+        justify-content: center;
+        gap: 1em;
+}
+
+/*BACK TO TOP*/
+.back-to-top{
+    background:#162660;
+    color:#D0E6FD;
+    padding:10px 30px;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:1rem;
+    position:fixed;
+    bottom:20px;
+    right:20px;
+}
+
+
+  /*SCREEN SIZING/ADJUSTING*/
+@media (max-width: 768px){
+     .navbar .container{
+             flex-direction: column;
+     }
+     
+     .hero p{
+             font-size: 1em;
+     }
+     
+     .hero h1{
+             font-size: 2em;
+     }
+     
+     .menu-section li{
+             flex-direction: column;
+             align-items: center; 
+             text-align: center;
+     }
+     
+     .menu-section .dish-img {
+             width: 100%; 
+             height: auto;
+             margin-right: 0;
+             margin-bottom: .75em;
+     }
+     
+     .menu-section .price{
+             float: none;
+             display: block;
+             margin-top: .5em;
+     }
+}
+
+footer{
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+}
